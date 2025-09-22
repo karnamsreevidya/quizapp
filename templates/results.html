@@ -1,0 +1,11 @@
+
+<h1>quiz results</h1>
+{% if answers %}
+<p>your answer for question 1 :{{answers.q1}}</p>
+<p>Your answer for question 2: {{answers.q2 }}</p>
+<p>Your answer for question 3: {{answers.q3 }}</p>
+<p>Your answer for question 4: {{answers.q4}}</p>
+<p>Score :{{score}}//{{total}}</p>
+{% else %}
+<p>No answers submitted.</p>
+{% endif %}

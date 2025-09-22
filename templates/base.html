@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/index1.css' %}">
+    
+</head>
+<body>
+    <h1>Quiz</h1>
+     <form method="POST" action="">
+    {% csrf_token %}
+
+    <h2>What is the capital of France?</h2>
+    <input type="radio" name="q1" value="A"> Berlin<br>
+    <input type="radio" name="q1" value="B"> Madrid<br>
+    <input type="radio" name="q1" value="C"> Paris<br>
+    <input type="radio" name="q1" value="D"> Rome<br>
+
+    <h2>Which planet is known as the Red Planet?</h2>
+    <input type="radio" name="q2" value="A"> Earth<br>
+    <input type="radio" name="q2" value="B"> Mars<br>
+    <input type="radio" name="q2" value="C"> Jupiter<br>
+    <input type="radio" name="q2" value="D"> Venus<br>
+
+    <h2>Who wrote ‘Romeo and Juliet’?</h2>
+    <input type="radio" name="q3" value="A"> Charles Dickens<br>
+    <input type="radio" name="q3" value="B"> William Shakespeare<br>
+    <input type="radio" name="q3" value="C"> Mark Twain<br>
+    <input type="radio" name="q3" value="D"> Jane Austen<br>
+
+    <h2>who is founder of Python?</h2>
+    <input type="radio" name="q4" value="A">James bond<br>
+    <input type="radio" name="q4" value="B">James Gosling<br>
+    <input type="radio" name="q4" value="C">Ratan tata <br>
+    <input type="radio" name="q4" value="D">prabuji<br><br>
+
+
+    <button type="submit">Submit</button>
+</form>
+
+</body>
+</html>
